@@ -4,24 +4,17 @@ const fs = require("fs");
 // file where we will store the notes
 const Notes = "notes.json";
 
-// ===== HELPER FUNCTIONS =====
-
-/**
- * Reads notes from the JSON file
- * Returns an array of notes, or empty array if file doesn't exist
- */
 
 function readNotes() {
   try {
     // if files exists
     if (!fs.existsSync(Notes)) {
-      // if not, return empty array
       return [];
     }
     // Read the file synchronously (blocking opertaion)
     // 'utf8' tells node to read it as text (not binary)
     const data = fs.readFileSync(Notes, "utf8");
-    return JSON.parse(data); //parse the JSON string into js
+    return JSON.parse(data);
   } catch (error) {
     console.error("Error reading notes:", error);
     return [];
@@ -40,11 +33,6 @@ function writeNotes(notes) {
     console.error("Error writing msg:", error);
   }
 }
-
-/**
- * Generates a unique ID based on timestamp
- * @returns {number} - Unique ID
- */
 
 function generateId() {
   return Date.now();

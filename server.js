@@ -102,7 +102,7 @@ function handleHome(req,res) {
       </style>
     </head>
     <body>
-      <h1>📔 Notes App API</h1>
+      <h1>Notes App API</h1>
       <p>Server is running! Use these endpoints:</p>
       
       <div class="endpoint">

@@ -1,26 +1,8 @@
 [
   {
-    "id": 1762868956058,
-    "title": "Shopping",
-    "content": "Buy milk, eggs, bread",
-    "createdAt": "2025-11-11T13:49:16.058Z"
-  },
-  {
-    "id": 1762869735451,
-    "title": "Gym req",
-    "content": "But dumbles of 3kg 2pcs",
-    "createdAt": "2025-11-11T14:02:15.451Z"
-  },
-  {
-    "id": 1762869784239,
+    "id": 1764750041035,
     "title": "Assignment",
-    "content": "Assignment submission by 12/11/25",
-    "createdAt": "2025-11-11T14:03:04.239Z"
-  },
-  {
-    "id": 1762871562641,
-    "title": "Test",
-    "content": "Maths Test on Tuesday",
-    "createdAt": "2025-11-11T14:32:42.641Z"
+    "content": "Complete all assingment by 5/12",
+    "createdAt": "2025-12-03T08:20:41.035Z"
   }
 ]
